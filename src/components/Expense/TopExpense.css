@@ -1,0 +1,25 @@
+@media (max-width: 1300px) {
+    .top-expense {
+        width: 100% !important;
+    }
+}
+
+
+
+.top-expense {
+    width: 35%;
+}
+
+.top-expense h2{
+    font-size: 24px;
+    font-weight: 600;
+    font-style: italic;
+}
+
+
+.expense-box {
+    background-color: white;
+    border-radius: 15px;
+    min-height: 300px;
+    padding: 20px;
+}

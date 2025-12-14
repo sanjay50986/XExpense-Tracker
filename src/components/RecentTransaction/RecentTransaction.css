@@ -1,0 +1,85 @@
+@media (max-width: 1300px) {
+    .recent-transaction {
+        width: 100% !important;
+    }
+}
+
+
+.recent-transaction {
+    width: 65%;
+}
+
+.recent-transaction h2{
+    font-size: 24px;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.recent-box {
+    background-color: white;
+    border-radius: 15px;
+    min-height: 300px;
+}
+
+.transction-data {
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(155, 155, 155, 1);
+}
+
+.transction-name h6, p {
+    color: rgba(0, 0, 0, 1);
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+
+}
+
+.transction-name p {
+    color: rgba(155, 155, 155, 1);
+    margin: 0;
+}
+
+.transction-price {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.transction-price span {
+    color: rgba(244, 187, 74, 1);
+}
+
+.transction-button {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+
+}
+.delete-button {
+    background-color: rgba(255, 62, 62, 1);   
+    border: none; 
+    border-radius: 15px;
+    height: 37px;
+    width: 37px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     box-shadow: 0px 8px 20px #00000040;
+}
+
+.edit-button {
+    background-color: rgba(244, 187, 74, 1);  
+    border: none; 
+    border-radius: 15px;
+    height: 37px;
+    width: 37px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     box-shadow: 0px 8px 20px #00000040;
+}

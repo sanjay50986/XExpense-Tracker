@@ -1,0 +1,32 @@
+@media (max-width: 1300px) {
+    .dasboard {
+        grid-template-columns: repeat(1, 1fr) !important;
+         grid-template-rows: repeat(3, 350px) !important;
+    }
+
+    .recent-transaction-expense {
+        flex-direction: column;
+    }
+}
+
+
+h1 {
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.dasboard {
+    background-color: rgba(98, 98, 98, 1);
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 350px;
+    padding: 30px;
+    gap: 30px;
+}
+
+.recent-transaction-expense {
+    display: flex;
+    width: 100%;
+    gap: 40px;
+}
